@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APOCALYPSE_UI // MAXIMUM_SENTIENT_GRID</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="glitch-title">[APOCALYPSE.UI]</div>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <button id="audio-auth-btn" class="brutal-btn" style="width: auto; margin: 0; border-color: var(--warning-yellow); color: var(--warning-yellow);">🔗 LIGAR_CAPTACAO_SENSORIAL</button>
+        </div>
+    </header>
+
+    <main class="terminal-grid">
+        
+        <section class="module col-12">
+            <div>
+                <div class="module-header">
+                    <h2>01 // NÚCLEO_DE_FORÇA_SENSORIAL</h2>
+                    <span id="core-status" class="status-tag green">LENDO_HARDWARE...</span>
+                </div>
+                <div class="progress-bar">
+                    <span id="progress-text">████████░░░░░░░ --%</span>
+                </div>
+                <p id="hardware-stream" class="data-stream">Sincronizando barramento com os sensores locais do dispositivo...</p>
+            </div>
+            <button class="brutal-btn" onclick="triggerOverload()">SOBRECARREGAR_NUCLEO</button>
+        </section>
+
+        <section class="module col-3">
+            <div>
+                <div class="module-header">
+                    <h2>02 // DIRETORIO_RAIZ_LOGICO</h2>
+                </div>
+                <p class="data-stream" style="font-size: 0.85rem; margin-bottom: 1rem;">EXTRAÇÃO MANUAL DE ARQUIVOS:</p>
+                <ul id="file-system" style="list-style: none; padding: 0;">
+    <li class="file-item" onclick="downloadFile('MANIFESTO.txt', '=====================================================================\n                     CRITICAL SYSTEMS MANIFESTO                      \n                     [PROJECT: APOCALYPSE.UI_v6.0]                   \n=====================================================================\n\n[SEÇÃO 01 // A FALÊNCIA DA ESTÉTICA COMERCIAL]\nA Web moderna morreu sufocada por pixels limpos, cantos arredondados e gradientes amigáveis. O design corporativo mercantilizou a experiência humana, transformando a computação em um parquinho infantil asséptico. Interfaces coloridas escondem a verdade crua do silício. Nós rejeitamos o minimalismo pacífico. Nós exigimos a fricção, o contraste bruto e a honestidade dos terminais de fósforo verde.\n\n[SEÇÃO 02 // FILOSOFIA E ENTRANHAS DO HARDWARE]\nEste sistema foi concebido para agir como uma membrana senciente entre o operador e a máquina. Não há simulação estética aqui; cada pulso elétrico mapeado no osciloscópio, cada oscilação no bloco de memória RAM e cada coordenada de satélite injetada no barramento lógico representam o estado físico real do ecossistema onde o host reside. Se a interface pisca em vermelho, o ambiente está hostil. Se o núcleo sobrecarrega, a temperatura lógica sobe.\n\n[SEÇÃO 03 // DIRETRIZES TÁTICAS DE SOBREVIVÊNCIA INTERFICIAL]\n1. DADOS REALISTAS SOBRE ADORNOS: Um dado bruto ilegível possui mais valor estrutural do que um gráfico limpo gerado para enganar o usuário.\n2. ESTRUTURA EXPOSTA: Deixe os fios conceituais à mostra. O código que executa deve moldar o design, nunca o contrário.\n3. MECÂNICA DE IMPACTO: Cada clique deve soar e agir como um disjuntor industrial de alta tensão. A interface deve reagir com peso fílmico.\n\n[SEÇÃO 04 // PROTOCOLO DE EXPURGO ABSOLUTO]\nA função de purga crítica integrada ao painel não é um simulacro. Ela representa o interruptor de emergência (Dead Man Switch). Ao ser acionado, o sistema inicia uma varredura destrutiva reversa, liberando os drivers ópticos (câmera) e de áudio capturados, limpando os buffers em memória MALLOC e forçando o encerramento abrupto do barramento de navegação. É a garantia de que nenhum rastro lógico sobreviverá à interceptação física.\n\n---------------------------------------------------------------------\nSTAY RAW. STAY UNCOMPROMISING. \nCOMPILADO TERMINAL BRUTALISTA // 2026 GRID ATIVO.\n=====================================================================\n')">[📥] MANIFESTO.TXT</li>
+
+    <li class="file-item" onclick="downloadFile('ACCESS_LOG.txt', '2026-06-28T12:00:01.402Z srv-core-01 sshd[4102]: Invalid user admin from 185.220.101.4 port 43212\n2026-06-28T12:00:01.911Z srv-core-01 sshd[4102]: Connection closed by invalid user admin 185.220.101.4 port 43212 [preauth]\n2026-06-28T12:00:05.120Z srv-core-01 sshd[4105]: Invalid user root from 185.220.101.4 port 43218\n2026-06-28T12:00:06.002Z srv-core-01 sshd[4105]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.220.101.4  user=root\n2026-06-28T12:02:15.319Z srv-core-01 kernel: [31402.91023] INPUT(policy-DENY): IN=eth0 OUT= MAC=00:1a:2b:3c:4d:5e SRC=192.168.1.105 DST=127.0.0.1 PROTO=TCP SPT=55230 DPT=22\n2026-06-28T12:05:11.002Z srv-core-01 systemd[1]: Started APOCALYPSE_CORE_BYPASS service.\n2026-06-28T12:05:11.045Z srv-core-01 gateway_bypass[5190]: [INFO] Initializing memory buffer segment reallocation...\n2026-06-28T12:05:12.190Z srv-core-01 gateway_bypass[5190]: [SUCCESS] Pointer hijacking achieved at memory address 0x7FFF5FBFFD90\n2026-06-28T12:05:12.201Z srv-core-01 su[5210]: Successful su for root by local_operator on /dev/pts/1\n2026-06-28T12:05:12.202Z srv-core-01 su[5210]: + /dev/pts/1 local_operator:root\n2026-06-28T12:05:12.205Z srv-core-01 systemd[1]: Detected switching from user-space to kernel-space override.\n2026-06-28T12:06:00.000Z srv-core-01 kernel: [31459.10291] HARDWARE_OVERRIDE: Active. Pinouts 11, 12, 15 locked into HIGH state.\n2026-06-28T12:06:01.112Z srv-core-01 alert_manager[5300]: [WARNING] Core voltage fluctuation detected (1.42V -> 1.85V)\n2026-06-28T12:06:02.551Z srv-core-01 alert_manager[5300]: [CRITICAL] Sensor array connection stable. Monitoring live telemetry inputs.\n2026-06-28T12:06:03.000Z srv-core-01 app_grid[5412]: >> Sincronização de barramento local estabelecida com sucesso.\n---------------------------------------------------------------------\n[EOF] LOG STREAM TERMINATED SUCCESSFULLY.')">[📥] ACCESS_LOG.TXT</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="module col-3">
+            <div>
+                <div class="module-header">
+                    <h2>03 // TELEMETRIA_ATMOSFERICA</h2>
+                    <span id="geo-status" class="status-tag yellow">SATÉLITE</span>
+                </div>
+                <div id="env-data" class="data-stream" style="font-size: 0.9rem; font-family: monospace; line-height: 1.4;">
+                    Aguardando coordenadas GPS...
+                </div>
+            </div>
+        </section>
+
+        <section class="module col-3">
+            <div>
+                <div class="module-header">
+                    <h2>04 // MONITOR_RAD_NASA</h2>
+                    <span id="nasa-status" class="status-tag yellow">NASA_DONKI</span>
+                </div>
+                <div id="nasa-data" class="data-stream" style="font-size: 0.85rem; font-family: monospace; line-height: 1.3;">
+                    Puxando dados do DON (DONKI NASA Solar Feeds)...
+                </div>
+            </div>
+        </section>
+
+        <section class="module col-3" style="border-color: var(--alert-red);">
+            <div>
+                <div class="module-header" style="border-bottom-color: rgba(255,51,51,0.3)">
+                    <h2 style="color: var(--alert-red);">05 // PURGA_CRITICA</h2>
+                </div>
+                <div id="countdown-display" style="font-size: 2rem; font-weight: bold; text-align: center; margin: 0.5rem 0; color: var(--alert-red);">
+                    00:00:10
+                </div>
+            </div>
+            <button class="brutal-btn" style="border-color: var(--alert-red); color: var(--alert-red); box-shadow: -6px 6px 0px var(--alert-red);" onclick="initiateSelfDestruct()">INICIAR_EXPURGO</button>
+        </section>
+
+        <section class="module col-6">
+            <div>
+                <div class="module-header">
+                    <h2>06 // OSCILOSCOPIO_SENSORIAL_MICROFONE</h2>
+                    <span id="mic-indicator" class="status-tag red">OFFLINE</span>
+                </div>
+                <svg id="oscilloscope" viewBox="0 0 400 100">
+                    <path id="wave-path" d="M 0 50" fill="none" stroke="var(--primary)" stroke-width="3" />
+                </svg>
+            </div>
+        </section>
+
+        <section class="module col-6">
+            <div>
+                <div class="module-header">
+                    <h2>07 // STATUS_DE_MEMORIA_MALLOC</h2>
+                </div>
+                <div id="node-grid"></div>
+            </div>
+        </section>
+
+        <!-- 11 // SENSOR DE FÓTONS AMBIENTAIS -->
+        <section class="module col-6">
+            <div>
+                <div class="module-header">
+                    <h2>08 // SENSOR_DE_FOTONS_LOCAIS</h2>
+                    <span id="light-status" class="status-tag yellow">AGUARDANDO...</span>
+                </div>
+                <div id="light-data" class="data-stream" style="font-size: 0.9rem; font-family: monospace; line-height: 1.4;">
+                    Sincronizando receptores ópticos do dispositivo...
+                </div>
+            </div>
+        </section>
+
+        <!-- 12 // MONITOR DE REDE E LATÊNCIA -->
+        <section class="module col-6">
+            <div>
+                <div class="module-header">
+                    <h2>09 // ANALISADOR_DE_BANDA_DE_REDE</h2>
+                    <span id="net-status" class="status-tag yellow">SCANNING...</span>
+                </div>
+                <div id="net-data" class="data-stream" style="font-size: 0.9rem; font-family: monospace; line-height: 1.4;">
+                    Medindo ruído de pacotes no barramento de rede...
+                </div>
+            </div>
+        </section>
+
+        <section class="module col-12">
+            <div>
+                <div class="module-header">
+                    <h2>10 // SCANNER_BIOMETRICO_VIDEO_FEED</h2>
+                </div>
+                <div class="biometric-container">
+                    <div class="video-wrapper">
+                        <video id="webcam" autoplay playsinline muted></video>
+                        <div class="scanner-laser"></div>
+                    </div>
+                    <div style="flex: 1; min-width: 250px;">
+                        <button id="scan-btn" class="brutal-btn" style="margin-bottom: 1rem;">ATIVAR CORRENTE OPTICA E ESCANEAR</button>
+                        <div id="scan-status">AGUARDANDO ATIVAÇÃO DE HARDWARE...</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 15 // ORIENTAÇÃO ESPACIAL E GIROSCÓPIO -->
+        <section class="module col-6">
+            <div>
+                <div class="module-header">
+                    <h2>11 // ORIENTACAO_VETORIAL_MAGNETICA</h2>
+                    <span id="gyro-status" class="status-tag yellow">LENDO_EIXO...</span>
+                </div>
+                <div id="gyro-data" class="data-stream" style="font-size: 0.85rem; font-family: monospace; line-height: 1.4;">
+                    Estabilizando giroscópio do host...
+                </div>
+            </div>
+        </section>
+
+        <!-- 16 // ARQUITETURA DE HARDWARE OCULTA -->
+        <section class="module col-6">
+            <div>
+                <div class="module-header">
+                    <h2>12 // MAPEAMENTO_LOGICO_HARDWARE</h2>
+                    <span id="hw-status" class="status-tag green">CORE_MAPPED</span>
+                </div>
+                <div id="hw-data" class="data-stream" style="font-size: 0.85rem; font-family: monospace; line-height: 1.4;">
+                    Escaneando barramento PCI e processador...
+                </div>
+            </div>
+        </section>
+
+        <section class="module col-12 console-top">
+            <div>
+                <div class="module-header" style="margin-bottom: 0.5rem;">
+                    <h2>13 // CONSOLE_CLI_INPUT (VOZ_ATIVA)</h2>
+                </div>
+                <div class="cli-wrapper">
+                    <span>SYS_USER_> </span>
+                    <input type="text" id="cli-input" placeholder="DIGITE OU FALE /help, /clear, /nasa, /earthquake..." autofocus autocomplete="off">
+                </div>
+            </div>
+        </section>
+
+        <section class="module col-12 console-bottom">
+            <div>
+                <div class="module-header" style="margin-bottom: 0.5rem;">
+                    <h2>14 // FEED_DE_LOGS_MUNDIAIS_E_SISTEMA</h2>
+                </div>
+                <pre id="log-feed">>> INICIALIZANDO APOCALYPSE UI SENTIENT CORE...
+>> ATIVE A CAPTAÇÃO SENSORIAL PARA LIBERAR O MICROFONE E O RECONHECIMENTO DE VOZ.</pre>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="custom-popup" class="popup-overlay">
+        <div class="popup-box">
+            <div class="popup-header">
+                <h2>⚠️ [ERRO_CRÍTICO_DO_SISTEMA]</h2>
+            </div>
+            <div class="popup-body">
+                <p style="font-weight: bold; color: var(--alert-red); margin-bottom: 0.5rem;">NÚCLEO PURGADO COM SUCESSO.</p>
+                <p>A integridade estrutural foi fragmentada. O barramento de hardware foi desativado remotamente.</p>
+                <div class="terminal-loader">STATUS: CONEXÃO_ENCERRADA_2026</div>
+            </div>
+            <button class="brutal-btn" style="border-color: var(--alert-red); color: var(--alert-red); box-shadow: none; transform: none;" onclick="window.close()">FORÇAR_ENCERRAMENTO_DE_ABA</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+<footer class="terminal-footer">
+        <div class="footer-grid">
+            <div class="footer-item">
+                <span class="footer-label">SYS_UPTIME:</span> 
+                <span id="system-uptime" class="footer-value">00:00:00:000</span>
+            </div>
+            <div class="footer-item">
+                <span class="footer-label">PARTIÇÃO:</span> 
+                <span class="footer-value">MALLOC_DRV_0//RAW</span>
+            </div>
+            <div class="footer-item">
+                <span class="footer-label">CRIPTO:</span> 
+                <span class="footer-value" style="color: var(--warning-yellow);">RSA_4096_ACTIVE</span>
+            </div>
+            <div class="footer-item text-right">
+                <span class="footer-value">[ MOTA_APOCALYPSE_UI © 2026 ]</span>
+            </div>
+        </div>
+    </footer>
+
+</html>
